@@ -1,0 +1,11 @@
+{
+  "name": "tamagui-native-flatten-count",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@tamagui/cli": "3.3.3",
+    "@tamagui/core": "3.3.3",
+    "react": "19.2.0",
+    "react-native": "0.83.0"
+  }
+}
